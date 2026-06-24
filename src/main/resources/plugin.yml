@@ -1,0 +1,48 @@
+name: KitAdderX
+main: kitadder.KitAdder
+api-version: 1.20
+version: 1
+author: B_nair
+depend: [Essentials]
+commands:
+   createkit:
+      description: This creates a kit from the items in your inventory.
+      usage: /<command> <kitname> (<delay>)
+      permission: ka.create
+      permission-message: You don't have <permission>
+      default: op
+   deletekit:
+      description: This deletes a kit from the items in your inventory.
+      usage: /<command> <kitname>
+      permission: ka.delete
+      permission-message: You don't have <permission>
+      default: op
+   addtokit:
+      description: This adds an item to a kit that you are holding.
+      usage: /<command> <kitname>
+      permission: ka.addto
+      permission-message: You don't have <permission>
+      default: op
+   idadd:
+      description: This adds an item to a kit with a material name and quantity.
+      usage: /<command> <kitname> <material> <quantity>
+      permission: ka.idadd
+      permission-message: You don't have <permission>
+      default: op
+   renamekit:
+      description: This renames an existing kit.
+      usage: /<command> <old kitname> <new kitname>
+      permission: ka.rename
+      permission-message: You don't have <permission>
+      default: op
+permissions:
+   ka.create:
+      description: Allows you to use the kit create command.
+   ka.delete:
+      description: Allows you to use the kit delete command.
+   ka.addto:
+      description: Allows you to use the addtokit command.
+   ka.idadd:
+      description: Allows you to use the idadd command.
+   ka.rename:
+      description: Allows you to use the renamekit command.

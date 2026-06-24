@@ -1,0 +1,9 @@
+fr:
+  cooldown: "§cTu dois encore attendre %s avant d'utiliser ce kit !"
+  received: "§aKit %s reçu !"
+  no-items: "§cAucun item trouvé pour le kit %s"
+
+en:
+  cooldown: "§cYou must wait %s before using this kit again!"
+  received: "§aKit %s has been given!"
+  no-items: "§cNo items found for kit %s"
